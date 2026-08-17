@@ -31,12 +31,12 @@ void generateFruit(Point& fruit, const std::vector<Point>& snake, const GameSett
         fruit.x = rand() % settings.width;
         fruit.y = rand() % settings.height;
 
-        // Проверяем, не попал ли фрукт на змейку
+        // проврека
         bool onSnake = std::any_of(snake.begin(), snake.end(), [&](const Point& part) {
             return part == fruit;
         });
 
-        if (!onSnake) break; // Нашли свободное место
+        if (!onSnake) break;
     }
 }
 
